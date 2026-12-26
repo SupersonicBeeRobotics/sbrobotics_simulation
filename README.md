@@ -1,5 +1,5 @@
-# sbrobotics_simulation
+# SB Robotics Simulation
 
-Shared Gazebo worlds and launch helpers for SB Robotics robots. Each robot's <robot>_simulation repository adds its model and tuning.
+Shared Gazebo worlds and launch helpers for SB Robotics robots. Each robot keeps its own model and tuning in `<robot>_simulation`.
 
-Placeholder: created to fix the repository structure. Code moves here once a second robot needs it.
+Empty for now.
