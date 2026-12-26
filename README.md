@@ -1,5 +1,11 @@
 # SB Robotics Simulation
 
-Shared Gazebo worlds and launch helpers for SB Robotics robots. Each robot keeps its own model and tuning in `<robot>_simulation`.
+Shared Gazebo simulation packages for SB Robotics robots. Each robot keeps its own Gazebo setup in `<robot>_simulation`. Not needed on the robot computer.
 
-Empty for now.
+## Packages
+
+- **sbrobotics_worlds**: Worlds and the Gazebo server configuration
+  - `simple`: Walls and obstacles
+  - `empty`: Ground only
+
+> Note: The name inside each world file matches its file name, so a launch file only needs the name.

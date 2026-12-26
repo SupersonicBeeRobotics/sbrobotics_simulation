@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>sbrobotics_worlds</name>
+  <version>0.1.0</version>
+  <description>Gazebo worlds shared by SB Robotics robots</description>
+
+  <author email="m.halimi@gmail.com">Mergim Halimi</author>
+
+  <maintainer email="m.halimi@gmail.com">Mergim Halimi</maintainer>
+
+  <url type="website">https://robotics.supersonicbee.com</url>
+  <url type="repository">https://github.com/SupersonicBeeRobotics/sbrobotics_simulation</url>
+
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+
+</package>
